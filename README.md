@@ -18,7 +18,6 @@
 
 ## Private Projects (Highlights)
 
-- **AirPane** — Sidecar 非対応の旧 iPad を、ケーブルレス・署名不要で Mac の拡張ディスプレイとして使うツール（`CGVirtualDisplay` + `ScreenCaptureKit` + `WebRTC` / Safari 受信 + タッチ入力逆送）
 - **KuroNode** — ローカル SQLite / CloudKit 基盤の個人用タスク・ナレッジハブ（macOS / iOS, SwiftUI, Notion / Google Tasks / Gemini / Apple リマインダー連携）
 - **Volumio Hardware Remote** — Raspberry Pi Pico 2 W + MicroPython + 1602 LCD + Blender 設計筐体による Volumio 物理リモコン
 - **go-testing-dojo** — Go の標準ライブラリのみで TDD・テーブル駆動テスト・DI / モック・CI 検疫を体系化した学習リポジトリ
