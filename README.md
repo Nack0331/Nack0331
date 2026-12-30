@@ -14,6 +14,7 @@
 - **[pico-lantern-controller](https://github.com/Nack0331/pico-lantern-controller)** — BRUNO LED ランタン（BOL001）を Raspberry Pi Pico W + MicroPython + MOSFET で Wi-Fi 遠隔制御・PWM 調光する DIY プロジェクト（Web UI / REST API / 電源・回路設計）
 - **[pasori_utils](https://github.com/Nack0331/pasori_utils)** — PaSoRi リーダー（RC-S320）から NFC 情報を取得する Python モジュール
 - **[humTempSense](https://github.com/Nack0331/humTempSense)** — Arduino Uno + DHT11 で取得した温湿度を I2C LCD（1602A）に表示するサンプル
+- **[AirPane](https://github.com/Nack0331/AirPane)** — Sidecar 非対応の旧 iPad を、ケーブルレス・署名不要で Mac の拡張ディスプレイとして使うツール（`CGVirtualDisplay` + `ScreenCaptureKit` + `WebRTC` / Safari 受信 + タッチ入力逆送）
 
 ## Private Projects (Highlights)
 
